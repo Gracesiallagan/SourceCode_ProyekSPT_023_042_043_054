@@ -1,9 +1,3 @@
-"""
-gpu_processor.py - GPU-Accelerated Batch Message Processing
-Cara jalankan:
-    python server/gpu_processor.py
-"""
-
 import time
 import hashlib
 import numpy as np
@@ -25,21 +19,9 @@ except ImportError:
 
 class GPUMessageProcessor:
     """
-    Pemrosesan pesan dalam batch menggunakan operasi paralel GPU-style.
-
-    CUDA Programming Model (Week 13):
-    ┌─────────────────────────────────────────────────────┐
-    │  HOST (CPU RAM)         DEVICE (GPU VRAM)           │
-    │  messages[]    ──→     feature_matrix               │
-    │                        W1, W2 (weights)             │
-    │                        hidden = ReLU(X @ W1)        │
-    │                        scores = sigmoid(hidden @ W2)│
-    │  scores[]      ←──     (ribuan CUDA thread paralel) │
-    └─────────────────────────────────────────────────────┘
-
-    Keunggulan GPU: ribuan CUDA core mengerjakan operasi
-    matematika secara SIMD (Single Instruction Multiple Data).
-    Speedup makin besar seiring besarnya batch.
+     Pemrosesan batch pesan menggunakan paralelisme GPU-style.
+    GPU menjalankan banyak operasi matematika secara bersamaan
+    sehingga pemrosesan data menjadi lebih cepat.
     """
 
     def __init__(self):

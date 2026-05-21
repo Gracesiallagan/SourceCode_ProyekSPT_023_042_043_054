@@ -1,11 +1,3 @@
-"""
-client.py - WebSocket Chat Client
-Cara jalankan (buka beberapa terminal):
-    python client.py
-    python client.py   (terminal lain)
-    python client.py   (terminal lain lagi)
-"""
-
 import asyncio
 import websockets
 import json

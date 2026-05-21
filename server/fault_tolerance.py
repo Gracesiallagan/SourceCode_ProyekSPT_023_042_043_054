@@ -1,8 +1,3 @@
-""" Konsep Week 9 - Fault Tolerance:
-Cara jalankan:
-    python server/fault_tolerance.py
-"""
-
 import asyncio
 import time
 import logging

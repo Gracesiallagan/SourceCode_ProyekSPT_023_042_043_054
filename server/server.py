@@ -1,6 +1,3 @@
-"""server.py - Async WebSocket Chat Server
-"""
-
 import asyncio
 import websockets
 import json
